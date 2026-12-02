@@ -50,16 +50,26 @@
       .card-meta { margin: 0; color: var(--muted); font-size: 12px; }
       .empty { padding: 45px 0; color: var(--muted); }
       .footer { padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
-      dialog { width: min(1100px, calc(100% - 28px)); max-height: calc(100dvh - 28px); padding: 0; border: 1px solid #65615a; background: #1b1b1a; color: var(--text); }
+      dialog { width: min(1420px, calc(100% - 28px)); height: min(850px, calc(100dvh - 28px)); max-height: calc(100dvh - 28px); padding: 0; border: 1px solid #65615a; background: #1b1b1a; color: var(--text); overflow: hidden; }
       dialog::backdrop { background: rgba(0,0,0,.84); }
       .dialog-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
       .dialog-head h2 { margin: 0; font: 700 23px/1.1 "Barlow Condensed", Impact, sans-serif; }
       .close { border: 0; background: transparent; color: var(--text); font-size: 27px; line-height: 1; }
-      .player { width: 100%; max-height: min(66dvh, 650px); display: block; background: #080808; }
-      .dialog-links { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 14px 18px 18px; font-size: 13px; }
+      .viewer-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(360px, .85fr); min-height: 0; height: calc(100% - 52px); }
+      .video-pane { min-width: 0; display: flex; flex-direction: column; justify-content: center; background: #0b0b0b; }
+      .player { width: 100%; max-height: 100%; display: block; background: #080808; }
+      .video-credit { margin: 0; padding: 12px 18px; color: var(--muted); font-size: 12px; }
+      .prompt-pane { min-width: 0; min-height: 0; display: flex; flex-direction: column; border-left: 1px solid var(--line); }
+      .prompt-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 20px 14px; border-bottom: 1px solid var(--line); }
+      .prompt-head h3 { margin: 0; font-size: 15px; }
+      .copy { flex: none; border: 1px solid var(--accent); background: var(--accent); color: #1d1915; font-size: 13px; font-weight: 700; padding: 8px 12px; }
+      .copy:disabled { opacity: .55; cursor: wait; }
+      .prompt-text { flex: 1; min-height: 0; margin: 0; padding: 18px 20px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; color: #dfdcd5; font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .dialog-links { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 14px 20px 18px; border-top: 1px solid var(--line); font-size: 13px; }
       .dialog-links a:hover { color: var(--accent); }
-      .dialog-note { margin: 0; padding: 0 18px 16px; color: var(--muted); font-size: 12px; }
+      .dialog-note { margin: 0; padding: 0 20px 16px; color: var(--muted); font-size: 12px; }
       @media (max-width: 1000px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hero { grid-template-columns: 1fr; } }
+      @media (max-width: 860px) { dialog { height: calc(100dvh - 20px); width: calc(100% - 20px); } .viewer-layout { grid-template-columns: 1fr; grid-template-rows: minmax(190px, 42%) minmax(0, 58%); } .prompt-pane { border-left: 0; border-top: 1px solid var(--line); } .video-credit { padding: 8px 14px; } .prompt-head { padding: 10px 14px; } .prompt-text { padding: 12px 14px; } .dialog-links { padding: 10px 14px; } .dialog-note { padding: 0 14px 10px; } }
       @media (max-width: 680px) { .shell { width: min(100% - 28px, 1500px); } .topbar nav { gap: 12px; } .topbar nav a:first-child { display: none; } .hero { gap: 20px; padding-top: 36px; } .hero-frame { aspect-ratio: 16/9; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 10px; } .card h2 { font-size: 14px; } .toolbar { align-items: stretch; } .search { width: 100%; } }
       @media (max-width: 430px) { .grid { grid-template-columns: 1fr; } .filters { max-height: 90px; overflow: auto; } }
       @media (prefers-reduced-motion: reduce) { .poster img { transition: none; } }
@@ -78,7 +88,7 @@
         <div class="hero-copy">
           <p class="eyebrow">The prompt and the result</p>
           <h1 id="page-title">Watch what<br />words make.</h1>
-          <p>Explore 44 creator-published MAGI-2 prompts. Play the resulting films here, then open the exact text and original post.</p>
+          <p>Explore 44 creator-published MAGI-2 prompts. Play each film and copy its exact prompt without leaving the page.</p>
         </div>
         <div class="hero-frame">
           <img src="https://magivideo.me/collected-media/posters/shes-too-fast.jpg" alt="A snowboard chase in a snowstorm" />
@@ -95,9 +105,18 @@
     <footer class="shell footer">Prompts and media belong to their respective creators. Every entry links to its original post.</footer>
     <dialog id="viewer" aria-labelledby="viewer-title">
       <div class="dialog-head"><h2 id="viewer-title"></h2><button id="close" class="close" type="button" aria-label="Close video">×</button></div>
-      <video id="player" class="player" controls playsinline preload="none"></video>
-      <div id="viewer-links" class="dialog-links"></div>
-      <p class="dialog-note">Video is served by MagiVideo. Credit and original post are linked above.</p>
+      <div class="viewer-layout">
+        <div class="video-pane">
+          <video id="player" class="player" controls playsinline preload="none"></video>
+          <p class="video-credit">Video served by MagiVideo</p>
+        </div>
+        <div class="prompt-pane">
+          <div class="prompt-head"><h3>Full prompt</h3><button id="copy-prompt" class="copy" type="button" disabled>Copy prompt</button></div>
+          <pre id="prompt-text" class="prompt-text" tabindex="0" aria-label="Full video prompt">Loading prompt...</pre>
+          <div id="viewer-links" class="dialog-links"></div>
+          <p class="dialog-note">Prompt and video are credited to the original creator.</p>
+        </div>
+      </div>
     </dialog>
     <script>
       const state = { items: [], category: 'All', query: '' };
@@ -108,6 +127,10 @@
       const player = document.getElementById('player');
       const title = document.getElementById('viewer-title');
       const links = document.getElementById('viewer-links');
+      const promptText = document.getElementById('prompt-text');
+      const copyPrompt = document.getElementById('copy-prompt');
+      let activePrompt = '';
+      let promptRequest = 0;
 
       function link(label, href) {
         const a = document.createElement('a');
@@ -118,17 +141,35 @@
       }
 
       function openItem(item, updateHash = true) {
+        const request = ++promptRequest;
+        activePrompt = '';
         title.textContent = item.title;
         player.poster = item.poster_url;
         player.src = item.video_url;
+        promptText.textContent = 'Loading prompt...';
+        promptText.scrollTop = 0;
+        copyPrompt.textContent = 'Copy prompt';
+        copyPrompt.disabled = true;
         links.replaceChildren(
-          link('Read and copy prompt', `https://github.com/zty5678/awesome-magi-2-prompts/tree/main/prompts/${item.id}`),
+          link('Prompt file on GitHub', `https://github.com/zty5678/awesome-magi-2-prompts/tree/main/prompts/${item.id}`),
           link('Original video post', item.original_video_post_url),
           link('Original prompt post', item.original_prompt_post_url)
         );
         if (!viewer.open) viewer.showModal();
         if (updateHash) history.replaceState(null, '', `#${encodeURIComponent(item.id)}`);
         player.play().catch(() => {});
+        fetch(item.prompt_file).then(response => {
+          if (!response.ok) throw new Error('Prompt could not be loaded');
+          return response.text();
+        }).then(prompt => {
+          if (request !== promptRequest) return;
+          activePrompt = prompt;
+          promptText.textContent = prompt;
+          copyPrompt.disabled = false;
+        }).catch(() => {
+          if (request !== promptRequest) return;
+          promptText.textContent = 'Could not load this prompt. Open the prompt file on GitHub using the link below.';
+        });
       }
 
       function render() {
@@ -162,8 +203,32 @@
         }
       }
 
-      viewer.addEventListener('close', () => { player.pause(); player.removeAttribute('src'); player.load(); history.replaceState(null, '', location.pathname + location.search); });
+      viewer.addEventListener('click', event => {
+        const bounds = viewer.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) viewer.close();
+      });
+      viewer.addEventListener('close', () => { ++promptRequest; activePrompt = ''; player.pause(); player.removeAttribute('src'); player.load(); history.replaceState(null, '', location.pathname + location.search); });
       document.getElementById('close').addEventListener('click', () => viewer.close());
+      copyPrompt.addEventListener('click', async () => {
+        if (!activePrompt) return;
+        try {
+          const field = document.createElement('textarea');
+          field.value = activePrompt;
+          field.setAttribute('readonly', '');
+          field.style.position = 'fixed';
+          field.style.opacity = '0';
+          viewer.append(field);
+          let copied = false;
+          try { field.select(); copied = document.execCommand('copy'); }
+          finally { field.remove(); }
+          copyPrompt.focus();
+          if (!copied) await navigator.clipboard.writeText(activePrompt);
+          copyPrompt.textContent = 'Copied';
+          setTimeout(() => { copyPrompt.textContent = 'Copy prompt'; }, 1800);
+        } catch {
+          copyPrompt.textContent = 'Copy failed';
+        }
+      });
       document.getElementById('search').addEventListener('input', event => { state.query = event.target.value.trim().toLowerCase(); render(); });
       fetch('data/prompts.json').then(response => { if (!response.ok) throw new Error('Could not load prompts'); return response.json(); }).then(items => {
         state.items = items;

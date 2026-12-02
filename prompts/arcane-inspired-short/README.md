@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/arcane-inspired-short.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/arcane-inspired-short.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#arcane-inspired-short) or [open the MP4](https://magivideo.me/collected-media/videos/arcane-inspired-short.mp4)
 - **Original video post:** [View on X](https://x.com/sloosh_ai/status/2126334668060680232)
 - **Original prompt post:** [View on X](https://x.com/sloosh_ai/status/2126334675333546491)
 - **Author:** [@sloosh_ai](https://x.com/sloosh_ai)

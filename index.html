@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#151515" />
+    <meta name="description" content="Browse 44 MAGI-2 video prompts and play every example in place." />
+    <title>Awesome MAGI-2 Prompts | Video gallery</title>
+    <link rel="preconnect" href="https://magivideo.me" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { color-scheme: dark; --bg: #151515; --panel: #20201e; --text: #f3f0e9; --muted: #aca9a2; --line: #48453f; --accent: #e8a967; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 "DM Sans", sans-serif; }
+      button, input { font: inherit; }
+      button { cursor: pointer; }
+      a { color: inherit; }
+      a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      .shell { width: min(1500px, calc(100% - 48px)); margin: auto; }
+      .topbar { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
+      .brand { font: 700 25px/1 "Barlow Condensed", Impact, sans-serif; letter-spacing: .035em; text-decoration: none; }
+      .brand span { color: var(--accent); }
+      .topbar nav { display: flex; gap: 22px; color: var(--muted); font-size: 13px; }
+      .topbar nav a:hover { color: var(--text); }
+      .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; align-items: end; padding: 54px 0 44px; }
+      .hero-copy { max-width: 560px; }
+      .eyebrow { margin: 0 0 15px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+      h1 { margin: 0; font: 700 clamp(52px, 7vw, 104px)/.88 "Barlow Condensed", Impact, sans-serif; letter-spacing: -.02em; text-transform: uppercase; }
+      .hero-copy > p:last-child { max-width: 450px; margin: 24px 0 0; color: var(--muted); font-size: 16px; }
+      .hero-frame { aspect-ratio: 21/9; position: relative; overflow: hidden; background: #292724; }
+      .hero-frame img { width: 100%; height: 100%; display: block; object-fit: cover; }
+      .hero-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.62), transparent 55%); }
+      .hero-caption { position: absolute; z-index: 1; left: 24px; bottom: 20px; font-weight: 600; }
+      .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 24px 0; border-top: 1px solid var(--line); }
+      .filters { display: flex; flex-wrap: wrap; gap: 7px; }
+      .filter { border: 1px solid var(--line); background: transparent; color: var(--muted); padding: 8px 12px; }
+      .filter[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #1d1915; font-weight: 700; }
+      .search { min-width: min(100%, 230px); padding: 9px 12px; border: 1px solid var(--line); border-radius: 0; background: var(--panel); color: var(--text); }
+      .result-count { color: var(--muted); font-size: 13px; margin: 4px 0 18px; }
+      .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 16px; padding-bottom: 80px; }
+      .card { min-width: 0; }
+      .card-button { width: 100%; display: block; padding: 0; border: 0; background: transparent; text-align: left; color: inherit; }
+      .poster { display: block; position: relative; aspect-ratio: 16/9; overflow: hidden; background: var(--panel); }
+      .poster img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .25s ease; }
+      .card-button:hover img { transform: scale(1.04); }
+      .play { position: absolute; left: 14px; bottom: 14px; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(22,22,22,.55); font-size: 15px; }
+      .card h2 { margin: 12px 0 2px; font-size: 15px; line-height: 1.25; }
+      .card-meta { margin: 0; color: var(--muted); font-size: 12px; }
+      .empty { padding: 45px 0; color: var(--muted); }
+      .footer { padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+      dialog { width: min(1100px, calc(100% - 28px)); max-height: calc(100dvh - 28px); padding: 0; border: 1px solid #65615a; background: #1b1b1a; color: var(--text); }
+      dialog::backdrop { background: rgba(0,0,0,.84); }
+      .dialog-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+      .dialog-head h2 { margin: 0; font: 700 23px/1.1 "Barlow Condensed", Impact, sans-serif; }
+      .close { border: 0; background: transparent; color: var(--text); font-size: 27px; line-height: 1; }
+      .player { width: 100%; max-height: min(66dvh, 650px); display: block; background: #080808; }
+      .dialog-links { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 14px 18px 18px; font-size: 13px; }
+      .dialog-links a:hover { color: var(--accent); }
+      .dialog-note { margin: 0; padding: 0 18px 16px; color: var(--muted); font-size: 12px; }
+      @media (max-width: 1000px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hero { grid-template-columns: 1fr; } }
+      @media (max-width: 680px) { .shell { width: min(100% - 28px, 1500px); } .topbar nav { gap: 12px; } .topbar nav a:first-child { display: none; } .hero { gap: 20px; padding-top: 36px; } .hero-frame { aspect-ratio: 16/9; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 10px; } .card h2 { font-size: 14px; } .toolbar { align-items: stretch; } .search { width: 100%; } }
+      @media (max-width: 430px) { .grid { grid-template-columns: 1fr; } .filters { max-height: 90px; overflow: auto; } }
+      @media (prefers-reduced-motion: reduce) { .poster img { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="brand" href="./">AWESOME <span>MAGI-2</span> PROMPTS</a>
+      <nav aria-label="Site links">
+        <a href="https://github.com/zty5678/awesome-magi-2-prompts">GitHub repository</a>
+        <a href="https://magivideo.me/prompts">MagiVideo</a>
+      </nav>
+    </header>
+    <main class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">The prompt and the result</p>
+          <h1 id="page-title">Watch what<br />words make.</h1>
+          <p>Explore 44 creator-published MAGI-2 prompts. Play the resulting films here, then open the exact text and original post.</p>
+        </div>
+        <div class="hero-frame">
+          <img src="https://magivideo.me/collected-media/posters/shes-too-fast.jpg" alt="A snowboard chase in a snowstorm" />
+          <div class="hero-caption">She's Too Fast</div>
+        </div>
+      </section>
+      <section class="toolbar" aria-label="Browse controls">
+        <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+        <input id="search" class="search" type="search" placeholder="Search prompts" aria-label="Search prompts" />
+      </section>
+      <p id="count" class="result-count" aria-live="polite"></p>
+      <section id="grid" class="grid" aria-label="Video prompt gallery"></section>
+    </main>
+    <footer class="shell footer">Prompts and media belong to their respective creators. Every entry links to its original post.</footer>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <div class="dialog-head"><h2 id="viewer-title"></h2><button id="close" class="close" type="button" aria-label="Close video">×</button></div>
+      <video id="player" class="player" controls playsinline preload="none"></video>
+      <div id="viewer-links" class="dialog-links"></div>
+      <p class="dialog-note">Video is served by MagiVideo. Credit and original post are linked above.</p>
+    </dialog>
+    <script>
+      const state = { items: [], category: 'All', query: '' };
+      const grid = document.getElementById('grid');
+      const filters = document.getElementById('filters');
+      const count = document.getElementById('count');
+      const viewer = document.getElementById('viewer');
+      const player = document.getElementById('player');
+      const title = document.getElementById('viewer-title');
+      const links = document.getElementById('viewer-links');
+
+      function link(label, href) {
+        const a = document.createElement('a');
+        a.textContent = label;
+        a.href = href;
+        if (href.startsWith('https://')) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+        return a;
+      }
+
+      function openItem(item, updateHash = true) {
+        title.textContent = item.title;
+        player.poster = item.poster_url;
+        player.src = item.video_url;
+        links.replaceChildren(
+          link('Read and copy prompt', `https://github.com/zty5678/awesome-magi-2-prompts/tree/main/prompts/${item.id}`),
+          link('Original video post', item.original_video_post_url),
+          link('Original prompt post', item.original_prompt_post_url)
+        );
+        if (!viewer.open) viewer.showModal();
+        if (updateHash) history.replaceState(null, '', `#${encodeURIComponent(item.id)}`);
+        player.play().catch(() => {});
+      }
+
+      function render() {
+        const visible = state.items.filter(item =>
+          (state.category === 'All' || item.category === state.category) &&
+          `${item.title} ${item.category} ${item.author}`.toLowerCase().includes(state.query)
+        );
+        count.textContent = `${visible.length} of ${state.items.length} videos`;
+        grid.replaceChildren();
+        if (!visible.length) { const empty = document.createElement('p'); empty.className = 'empty'; empty.textContent = 'No prompts match your search.'; grid.append(empty); }
+        for (const item of visible) {
+          const article = document.createElement('article'); article.className = 'card';
+          const button = document.createElement('button'); button.type = 'button'; button.className = 'card-button'; button.setAttribute('aria-label', `Play ${item.title}`);
+          const poster = document.createElement('span'); poster.className = 'poster';
+          const image = document.createElement('img'); image.src = item.poster_url; image.alt = ''; image.loading = 'lazy';
+          const play = document.createElement('span'); play.className = 'play'; play.textContent = '▶'; play.setAttribute('aria-hidden', 'true');
+          poster.append(image, play);
+          const heading = document.createElement('h2'); heading.textContent = item.title;
+          const meta = document.createElement('p'); meta.className = 'card-meta'; meta.textContent = `${item.category} | ${item.duration_seconds}s`;
+          button.append(poster, heading, meta); button.addEventListener('click', () => openItem(item));
+          article.append(button); grid.append(article);
+        }
+      }
+
+      function renderFilters() {
+        const categories = ['All', ...new Set(state.items.map(item => item.category))];
+        for (const category of categories) {
+          const button = document.createElement('button'); button.type = 'button'; button.className = 'filter'; button.textContent = category; button.setAttribute('aria-pressed', category === state.category);
+          button.addEventListener('click', () => { state.category = category; for (const child of filters.children) child.setAttribute('aria-pressed', child === button); render(); });
+          filters.append(button);
+        }
+      }
+
+      viewer.addEventListener('close', () => { player.pause(); player.removeAttribute('src'); player.load(); history.replaceState(null, '', location.pathname + location.search); });
+      document.getElementById('close').addEventListener('click', () => viewer.close());
+      document.getElementById('search').addEventListener('input', event => { state.query = event.target.value.trim().toLowerCase(); render(); });
+      fetch('data/prompts.json').then(response => { if (!response.ok) throw new Error('Could not load prompts'); return response.json(); }).then(items => {
+        state.items = items;
+        renderFilters(); render();
+        const id = decodeURIComponent(location.hash.slice(1));
+        const selected = items.find(item => item.id === id);
+        if (selected) openItem(selected, false);
+      }).catch(() => { count.textContent = 'Could not load the gallery. Please refresh the page.'; });
+    </script>
+  </body>
+</html>

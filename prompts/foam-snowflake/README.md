@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/foam-snowflake.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/foam-snowflake.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#foam-snowflake) or [open the MP4](https://magivideo.me/collected-media/videos/foam-snowflake.mp4)
 - **Original video post:** [View on X](https://x.com/airina_xyz/status/2125953505529823573)
 - **Original prompt post:** [View on X](https://x.com/airina_xyz/status/2125953505529823573)
 - **Author:** [@airina_xyz](https://x.com/airina_xyz)

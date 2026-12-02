@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/buy-the-radish.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/buy-the-radish.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#buy-the-radish) or [open the MP4](https://magivideo.me/collected-media/videos/buy-the-radish.mp4)
 - **Original video post:** [View on X](https://x.com/abulu8/status/2125929153639936164)
 - **Original prompt post:** [View on X](https://x.com/abulu8/status/2125929153639936164)
 - **Author:** [@abulu8](https://x.com/abulu8)

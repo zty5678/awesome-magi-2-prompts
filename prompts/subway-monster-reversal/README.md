@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/subway-monster-reversal.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/subway-monster-reversal.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#subway-monster-reversal) or [open the MP4](https://magivideo.me/collected-media/videos/subway-monster-reversal.mp4)
 - **Original video post:** [View on X](https://x.com/Adam38363368936/status/2127203113585303627)
 - **Original prompt post:** [View on X](https://x.com/Adam38363368936/status/2127203386210840857)
 - **Author:** [@Adam38363368936](https://x.com/Adam38363368936)

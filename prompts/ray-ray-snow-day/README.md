@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/ray-ray-snow-day.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/ray-ray-snow-day.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#ray-ray-snow-day) or [open the MP4](https://magivideo.me/collected-media/videos/ray-ray-snow-day.mp4)
 - **Original video post:** [View on X](https://x.com/samiphere/status/2127417774595268941)
 - **Original prompt post:** [View on X](https://x.com/samiphere/status/2127417774595268941)
 - **Author:** [@samiphere](https://x.com/samiphere)

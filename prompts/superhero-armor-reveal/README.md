@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/superhero-armor-reveal.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/superhero-armor-reveal.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#superhero-armor-reveal) or [open the MP4](https://magivideo.me/collected-media/videos/superhero-armor-reveal.mp4)
 - **Original video post:** [View on X](https://x.com/Gwsubsa/status/2125923182934639071)
 - **Original prompt post:** [View on X](https://x.com/Gwsubsa/status/2125923182934639071)
 - **Author:** [@Gwsubsa](https://x.com/Gwsubsa)

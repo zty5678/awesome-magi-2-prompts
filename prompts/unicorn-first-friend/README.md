@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/unicorn-first-friend.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/unicorn-first-friend.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#unicorn-first-friend) or [open the MP4](https://magivideo.me/collected-media/videos/unicorn-first-friend.mp4)
 - **Original video post:** [View on X](https://x.com/chandrapie/status/2126680897701454215)
 - **Original prompt post:** [View on X](https://x.com/chandrapie/status/2126680897701454215)
 - **Author:** [@chandrapie](https://x.com/chandrapie)

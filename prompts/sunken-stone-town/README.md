@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/sunken-stone-town.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/sunken-stone-town.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#sunken-stone-town) or [open the MP4](https://magivideo.me/collected-media/videos/sunken-stone-town.mp4)
 - **Original video post:** [View on X](https://x.com/akakuma0219/status/2125953898360029477)
 - **Original prompt post:** [View on X](https://x.com/akakuma0219/status/2125953967322812908)
 - **Author:** [@akakuma0219](https://x.com/akakuma0219)

@@ -1,9 +1,9 @@
 # Tokyo Rain Chase
 
-![Video poster](https://magivideo.me/collected-media/posters/tokyo-rain-chase.jpg)
+![Video poster](https://magivideo.me/collected-media/posters/tokyo-rain-chase.jpg?v=20261201)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/tokyo-rain-chase.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#tokyo-rain-chase) or [open the MP4](https://magivideo.me/collected-media/videos/tokyo-rain-chase.mp4?v=20261201)
 - **Original video post:** [View on X](https://x.com/PixelAigc/status/2126111473214833082)
 - **Original prompt post:** [View on X](https://x.com/PixelAigc/status/2126169825525526963)
 - **Author:** [@PixelAigc](https://x.com/PixelAigc)

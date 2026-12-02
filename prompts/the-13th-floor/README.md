@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/the-13th-floor.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/the-13th-floor.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#the-13th-floor) or [open the MP4](https://magivideo.me/collected-media/videos/the-13th-floor.mp4)
 - **Original video post:** [View on X](https://x.com/Hope_Ai01/status/2125920173903184107)
 - **Original prompt post:** [View on X](https://x.com/Hope_Ai01/status/2125920173903184107)
 - **Author:** [@Hope_Ai01](https://x.com/Hope_Ai01)

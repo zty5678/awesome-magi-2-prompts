@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/a-day-in-london.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/a-day-in-london.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#a-day-in-london) or [open the MP4](https://magivideo.me/collected-media/videos/a-day-in-london.mp4)
 - **Original video post:** [View on X](https://x.com/AIwithkhan/status/2125945816229859418)
 - **Original prompt post:** [View on X](https://x.com/AIwithkhan/status/2125945816229859418)
 - **Author:** [@AIwithkhan](https://x.com/AIwithkhan)

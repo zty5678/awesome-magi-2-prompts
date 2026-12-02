@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/coastal-highway-crash.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/coastal-highway-crash.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#coastal-highway-crash) or [open the MP4](https://magivideo.me/collected-media/videos/coastal-highway-crash.mp4)
 - **Original video post:** [View on X](https://x.com/manualdeia/status/2126318219728154717)
 - **Original prompt post:** [View on X](https://x.com/manualdeia/status/2126318219728154717)
 - **Author:** [@manualdeia](https://x.com/manualdeia)

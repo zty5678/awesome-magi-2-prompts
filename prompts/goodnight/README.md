@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/goodnight.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/goodnight.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#goodnight) or [open the MP4](https://magivideo.me/collected-media/videos/goodnight.mp4)
 - **Original video post:** [View on X](https://x.com/ai_japan_muse/status/2125961035328921722)
 - **Original prompt post:** [View on X](https://x.com/ai_japan_muse/status/2125961035328921722)
 - **Author:** [@ai_japan_muse](https://x.com/ai_japan_muse)

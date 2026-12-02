@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/goose-stole-the-crown.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/goose-stole-the-crown.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#goose-stole-the-crown) or [open the MP4](https://magivideo.me/collected-media/videos/goose-stole-the-crown.mp4)
 - **Original video post:** [View on X](https://x.com/MaAyyoub/status/2127074471181742329)
 - **Original prompt post:** [View on X](https://x.com/MaAyyoub/status/2127074476336525768)
 - **Author:** [@MaAyyoub](https://x.com/MaAyyoub)

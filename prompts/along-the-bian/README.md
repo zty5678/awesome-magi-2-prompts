@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/along-the-bian.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/along-the-bian.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#along-the-bian) or [open the MP4](https://magivideo.me/collected-media/videos/along-the-bian.mp4)
 - **Original video post:** [View on X](https://x.com/PixelAigc/status/2125940739293216834)
 - **Original prompt post:** [View on X](https://x.com/PixelAigc/status/2125940742518681943)
 - **Author:** [@PixelAigc](https://x.com/PixelAigc)

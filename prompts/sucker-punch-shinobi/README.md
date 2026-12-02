@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/sucker-punch-shinobi.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/sucker-punch-shinobi.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#sucker-punch-shinobi) or [open the MP4](https://magivideo.me/collected-media/videos/sucker-punch-shinobi.mp4)
 - **Original video post:** [View on X](https://x.com/neuralshockwave/status/2127076672780562718)
 - **Original prompt post:** [View on X](https://x.com/neuralshockwave/status/2127076675955327176)
 - **Author:** [@neuralshockwave](https://x.com/neuralshockwave)

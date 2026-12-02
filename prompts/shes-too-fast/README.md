@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/shes-too-fast.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/shes-too-fast.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#shes-too-fast) or [open the MP4](https://magivideo.me/collected-media/videos/shes-too-fast.mp4)
 - **Original video post:** [View on X](https://x.com/magiai_hq/status/2125811625198522612)
 - **Original prompt post:** [View on X](https://x.com/magiai_hq/status/2125811625198522612)
 - **Author:** [@magiai_hq](https://x.com/magiai_hq)

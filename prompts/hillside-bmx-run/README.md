@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/hillside-bmx-run.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/hillside-bmx-run.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#hillside-bmx-run) or [open the MP4](https://magivideo.me/collected-media/videos/hillside-bmx-run.mp4)
 - **Original video post:** [View on X](https://x.com/JADM823/status/2126748539481116691)
 - **Original prompt post:** [View on X](https://x.com/JADM823/status/2126748546766663765)
 - **Author:** [@JADM823](https://x.com/JADM823)

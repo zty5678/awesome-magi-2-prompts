@@ -3,7 +3,7 @@
 ![Video poster](https://magivideo.me/collected-media/posters/school-hallway-zombie.jpg)
 
 - **Prompt:** [View or copy the exact prompt](prompt.txt)
-- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/school-hallway-zombie.mp4)
+- **Video:** [Play in GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/#school-hallway-zombie) or [open the MP4](https://magivideo.me/collected-media/videos/school-hallway-zombie.mp4)
 - **Original video post:** [View on X](https://x.com/chandrapie/status/2126313457301811529)
 - **Original prompt post:** [View on X](https://x.com/chandrapie/status/2126314962343833949)
 - **Author:** [@chandrapie](https://x.com/chandrapie)

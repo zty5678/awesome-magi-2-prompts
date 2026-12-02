@@ -1,0 +1,29 @@
+# Foam Snowflake
+
+![Video poster](https://magivideo.me/collected-media/posters/foam-snowflake.jpg)
+
+- **Prompt:** [View or copy the exact prompt](prompt.txt)
+- **Video:** [Watch the MAGI-2 example](https://magivideo.me/collected-media/videos/foam-snowflake.mp4)
+- **Original video post:** [View on X](https://x.com/airina_xyz/status/2125953505529823573)
+- **Original prompt post:** [View on X](https://x.com/airina_xyz/status/2125953505529823573)
+- **Author:** [@airina_xyz](https://x.com/airina_xyz)
+- **Duration:** 20s
+- **Aspect ratio:** 16:9
+- **Reference images required:** No
+- **Try it:** [Open MagiVideo Studio with this prompt](https://magivideo.me/?promptId=foam-snowflake)
+
+### Prompt
+
+```text
+No music. 20-second spectacular urban Christmas film following two professional window cleaners on a securely suspended maintenance platform outside a modern skyscraper. One wears a navy waterproof jacket and the other a red jacket. They decide to surprise the office employees by drawing a gigantic festive snowflake using removable white window-cleaning foam. Beautiful winter cityscape, dramatic perspective and realistic glass architecture.
+00:00–00:02: Extreme downward-looking shot revealing the dizzying height above a snowy city street.
+00:02–00:04: Wide aerial shot of the maintenance platform suspended outside the skyscraper.
+00:04–00:06: Close-up of a gloved hand drawing a long white foam line on the glass.
+00:06–00:08: Interior office shot of curious employees looking toward the window.
+00:08–00:10: Exterior side shot as both window cleaners rapidly add symmetrical branches to their design.
+00:10–00:12: Macro shot of delicate foam bubbles against the reflective glass.
+00:12–00:14: Interior reaction shot as the employees realize what the workers are drawing.
+00:14–00:17: Sweeping aerial pullback revealing the enormous completed snowflake covering several window panels.
+00:17–00:20: The two workers wave from their platform as the employees applaud through the glass.
+Maintain consistent skyscraper geometry, platform construction, safety equipment and snowflake design. Realistic glass reflections, foam texture, atmospheric perspective and coherent interior-exterior spatial relationships. SFX: wind, squeaking squeegees, platform machinery and muffled applause. No music.
+```

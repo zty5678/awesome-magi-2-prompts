@@ -79,10 +79,6 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 19 | [Forest Cup Noodle](prompts/forest-cup-noodle/README.md) | 17s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#forest-cup-noodle) | [X post](https://x.com/studio_oneroom/status/2125917531743695064) |
 | 22 | [Culinary Master Chef](prompts/culinary-master-chef/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#culinary-master-chef) | [X post](https://x.com/ChillaiKalan__/status/2125853960187888050) |
 
-## Video storage
-
-The 44 MP4 examples total about **627 MiB** locally. They are served from `magivideo.me/collected-media/videos/` and played in the [GitHub Pages gallery](https://zty5678.github.io/awesome-magi-2-prompts/). Keeping them out of Git makes clones and updates fast. If the site later moves videos to object storage, update the video links in this repository; keep the prompts and metadata in Git.
-
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the source and attribution requirements.

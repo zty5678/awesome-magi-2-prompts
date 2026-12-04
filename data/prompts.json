@@ -719,5 +719,55 @@
     "aspect_ratio": "16:9",
     "needs_references": false,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#paper-collage-japan"
+  },
+  {
+    "id": "summer-festival-night",
+    "title": "Summer Festival Night",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/summer-festival-night/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/summer-festival-night.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/summer-festival-night.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/LudovicCreator/status/2128202625241792964",
+    "original_prompt_post_url": "https://x.com/LudovicCreator/status/2128202648348160495",
+    "author": "LudovicCreator",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#summer-festival-night"
+  },
+  {
+    "id": "girlfriend-doorway-welcome",
+    "title": "Girlfriend at the Door",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/girlfriend-doorway-welcome/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/girlfriend-doorway-welcome.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/girlfriend-doorway-welcome.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/nicebabycat/status/2128405984808935862",
+    "original_prompt_post_url": "https://x.com/nicebabycat/status/2128405984808935862",
+    "author": "nicebabycat",
+    "duration_seconds": 7.221,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#girlfriend-doorway-welcome"
+  },
+  {
+    "id": "night-homecoming-pov",
+    "title": "Night Homecoming Couple POV",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/night-homecoming-pov/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/night-homecoming-pov.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/night-homecoming-pov.jpg",
+    "reference_image_urls": [
+      "https://magivideo.me/collected-media/references/night-homecoming-pov-image2.jpg"
+    ],
+    "original_video_post_url": "https://x.com/lishaoyao/status/2128513629372961080",
+    "original_prompt_post_url": "https://x.com/lishaoyao/status/2128513785023598706",
+    "author": "lishaoyao",
+    "duration_seconds": 15.12,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#night-homecoming-pov"
   }
 ]

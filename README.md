@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **44 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 44 examples without leaving the gallery.
+A curated collection of **47 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 47 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -44,6 +44,9 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 34 | [Paris–Milan–Tokyo Fashion Run](prompts/paris-milan-tokyo/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#paris-milan-tokyo) | [X post](https://x.com/ai_lifehack55/status/2126618555668140215) |
 | 39 | [Victorian Christmas Eve POV](prompts/victorian-christmas-eve/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#victorian-christmas-eve) | [X post](https://x.com/Nick_mmmAI/status/2127126900355293647) |
 | 42 | [Real-model OOTD Fashion Vlog](prompts/ootd-fashion-vlog/README.md) | 18s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#ootd-fashion-vlog) | [X post](https://x.com/johnAGI168/status/2126534486795960588) |
+| 45 | [Summer Festival Night](prompts/summer-festival-night/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#summer-festival-night) | [X post](https://x.com/LudovicCreator/status/2128202625241792964) |
+| 46 | [Girlfriend at the Door](prompts/girlfriend-doorway-welcome/README.md) | 7s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#girlfriend-doorway-welcome) | [X post](https://x.com/nicebabycat/status/2128405984808935862) |
+| 47 | [Night Homecoming Couple POV](prompts/night-homecoming-pov/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#night-homecoming-pov) | [X post](https://x.com/lishaoyao/status/2128513629372961080) |
 
 ## Fantasy & Sci-Fi
 

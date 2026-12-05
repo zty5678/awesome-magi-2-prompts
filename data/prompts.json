@@ -784,7 +784,7 @@
     "duration_seconds": 30.16,
     "aspect_ratio": "9:16",
     "needs_references": false,
-    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts#missed-last-train"
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#missed-last-train"
   },
   {
     "id": "megalodon-deep-sea",
@@ -800,6 +800,6 @@
     "duration_seconds": 10.0,
     "aspect_ratio": "16:9",
     "needs_references": false,
-    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts#megalodon-deep-sea"
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#megalodon-deep-sea"
   }
 ]

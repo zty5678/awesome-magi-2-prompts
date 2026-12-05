@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **47 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 47 examples without leaving the gallery.
+A curated collection of **49 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 49 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -47,6 +47,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 45 | [Summer Festival Night](prompts/summer-festival-night/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#summer-festival-night) | [X post](https://x.com/LudovicCreator/status/2128202625241792964) |
 | 46 | [Girlfriend at the Door](prompts/girlfriend-doorway-welcome/README.md) | 7s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#girlfriend-doorway-welcome) | [X post](https://x.com/nicebabycat/status/2128405984808935862) |
 | 47 | [Night Homecoming Couple POV](prompts/night-homecoming-pov/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#night-homecoming-pov) | [X post](https://x.com/lishaoyao/status/2128513629372961080) |
+| 48 | [Missed the Last Train](prompts/missed-last-train/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#missed-last-train) | [X post](https://x.com/LudovicCreator/status/2128927343750025564) |
 
 ## Fantasy & Sci-Fi
 
@@ -63,6 +64,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 36 | [Subway Monster Reversal](prompts/subway-monster-reversal/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#subway-monster-reversal) | [X post](https://x.com/Adam38363368936/status/2127203113585303627) |
 | 40 | [Wizard Hat Chicken](prompts/wizard-hat-chicken/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#wizard-hat-chicken) | [X post](https://x.com/LudovicCreator/status/2127115550522237352) |
 | 43 | [A Goose Stole the King's Crown](prompts/goose-stole-the-crown/README.md) | 32.8s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#goose-stole-the-crown) | [X post](https://x.com/MaAyyoub/status/2127074471181742329) |
+| 49 | [Megalodon Deep-Sea Pass](prompts/megalodon-deep-sea/README.md) | 10s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#megalodon-deep-sea) | [X post](https://x.com/JasonHeatony7/status/2129119293723779443) |
 
 ## Miniature & Creative
 

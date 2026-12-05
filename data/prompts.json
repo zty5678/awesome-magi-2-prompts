@@ -769,5 +769,37 @@
     "aspect_ratio": "16:9",
     "needs_references": true,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#night-homecoming-pov"
+  },
+  {
+    "id": "missed-last-train",
+    "title": "Missed the Last Train",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/missed-last-train/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/missed-last-train.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/missed-last-train.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/LudovicCreator/status/2128927343750025564",
+    "original_prompt_post_url": "https://x.com/LudovicCreator/status/2128927366495830165",
+    "author": "LudovicCreator",
+    "duration_seconds": 30.16,
+    "aspect_ratio": "9:16",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts#missed-last-train"
+  },
+  {
+    "id": "megalodon-deep-sea",
+    "title": "Megalodon Deep-Sea Pass",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/megalodon-deep-sea/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/megalodon-deep-sea.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/megalodon-deep-sea.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/JasonHeatony7/status/2129119293723779443",
+    "original_prompt_post_url": "https://x.com/JasonHeatony7/status/2129119293723779443",
+    "author": "JasonHeatony7",
+    "duration_seconds": 10.0,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts#megalodon-deep-sea"
   }
 ]

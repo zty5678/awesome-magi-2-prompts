@@ -881,5 +881,21 @@
     "aspect_ratio": "16:9",
     "needs_references": true,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#trick-that-took-70-years"
+  },
+  {
+    "id": "dining-table-dance",
+    "title": "Dining-Table Dance",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/dining-table-dance/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/dining-table-dance.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/dining-table-dance.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/msjiaozhu/status/2130242307811361211",
+    "original_prompt_post_url": "https://x.com/msjiaozhu/status/2130242310889976299",
+    "author": "msjiaozhu",
+    "duration_seconds": 25.1,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#dining-table-dance"
   }
 ]

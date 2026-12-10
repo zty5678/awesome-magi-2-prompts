@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **54 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 54 examples without leaving the gallery.
+A curated collection of **55 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 55 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -51,6 +51,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 51 | [Even the Dead Fear Spiders](prompts/even-the-dead-fear-spiders/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#even-the-dead-fear-spiders) | [X post](https://x.com/anditiarizki/status/2129523749208621212) |
 | 53 | [Sofa Panties Misunderstanding](prompts/sofa-panties-misunderstanding/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#sofa-panties-misunderstanding) | [X post](https://x.com/TrixiHQ/status/2130215285621719140) |
 | 54 | [The Trick That Took 70 Years](prompts/trick-that-took-70-years/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#trick-that-took-70-years) | [X post](https://x.com/NexlowX/status/2130600290554380560) |
+| 55 | [Dining-Table Dance](prompts/dining-table-dance/README.md) | 25s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#dining-table-dance) | [X post](https://x.com/msjiaozhu/status/2130242307811361211) |
 
 ## Fantasy & Sci-Fi
 

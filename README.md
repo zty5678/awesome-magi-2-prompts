@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **55 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 55 examples without leaving the gallery.
+A curated collection of **58 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 58 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -52,6 +52,8 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 53 | [Sofa Panties Misunderstanding](prompts/sofa-panties-misunderstanding/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#sofa-panties-misunderstanding) | [X post](https://x.com/TrixiHQ/status/2130215285621719140) |
 | 54 | [The Trick That Took 70 Years](prompts/trick-that-took-70-years/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#trick-that-took-70-years) | [X post](https://x.com/NexlowX/status/2130600290554380560) |
 | 55 | [Dining-Table Dance](prompts/dining-table-dance/README.md) | 25s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#dining-table-dance) | [X post](https://x.com/msjiaozhu/status/2130242307811361211) |
+| 56 | [Rooftop Selfie Duel](prompts/rooftop-selfie-duel/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#rooftop-selfie-duel) | [X post](https://x.com/ai_lifehack55/status/2130959051001577537) |
+| 58 | [Kabukicho Night Group Walk](prompts/kabukicho-group-walk/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#kabukicho-group-walk) | [X post](https://x.com/K01357405/status/2130980875643064585) |
 
 ## Fantasy & Sci-Fi
 
@@ -70,6 +72,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 43 | [A Goose Stole the King's Crown](prompts/goose-stole-the-crown/README.md) | 32.8s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#goose-stole-the-crown) | [X post](https://x.com/MaAyyoub/status/2127074471181742329) |
 | 49 | [Megalodon Deep-Sea Pass](prompts/megalodon-deep-sea/README.md) | 10s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#megalodon-deep-sea) | [X post](https://x.com/JasonHeatony7/status/2129119293723779443) |
 | 50 | [The Girl Who Freed a Star](prompts/girl-who-freed-a-star/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#girl-who-freed-a-star) | [X post](https://x.com/art_muse/status/2129619205410767063) |
+| 57 | [Missed the Bus, Not the Class](prompts/missed-the-bus/README.md) | 20s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#missed-the-bus) | [X post](https://x.com/anditiarizki/status/2130973300994211891) |
 
 ## Miniature & Creative
 

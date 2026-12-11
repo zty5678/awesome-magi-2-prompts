@@ -897,5 +897,53 @@
     "aspect_ratio": "16:9",
     "needs_references": true,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#dining-table-dance"
+  },
+  {
+    "id": "rooftop-selfie-duel",
+    "title": "Rooftop Selfie Duel",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/rooftop-selfie-duel/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/rooftop-selfie-duel.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/rooftop-selfie-duel.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/ai_lifehack55/status/2130959051001577537",
+    "original_prompt_post_url": "https://x.com/ai_lifehack55/status/2130959051001577537",
+    "author": "ai_lifehack55",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "1:1",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#rooftop-selfie-duel"
+  },
+  {
+    "id": "missed-the-bus",
+    "title": "Missed the Bus, Not the Class",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/missed-the-bus/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/missed-the-bus.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/missed-the-bus.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/anditiarizki/status/2130973300994211891",
+    "original_prompt_post_url": "https://x.com/anditiarizki/status/2130973300994211891",
+    "author": "anditiarizki",
+    "duration_seconds": 20.2,
+    "aspect_ratio": "9:16",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#missed-the-bus"
+  },
+  {
+    "id": "kabukicho-group-walk",
+    "title": "Kabukicho Night Group Walk",
+    "category": "Cinema & Drama",
+    "prompt_file": "prompts/kabukicho-group-walk/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/kabukicho-group-walk.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/kabukicho-group-walk.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/K01357405/status/2130980875643064585",
+    "original_prompt_post_url": "https://x.com/K01357405/status/2130982527196373262",
+    "author": "K01357405",
+    "duration_seconds": 30.2,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#kabukicho-group-walk"
   }
 ]

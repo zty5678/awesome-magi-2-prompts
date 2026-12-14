@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **58 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 58 examples without leaving the gallery.
+A curated collection of **65 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 65 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -27,6 +27,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 32 | [Hillside BMX Run](prompts/hillside-bmx-run/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#hillside-bmx-run) | [X post](https://x.com/JADM823/status/2126748539481116691) |
 | 37 | [Robot Boxing](prompts/robot-boxing/README.md) | 18s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#robot-boxing) | [X post](https://x.com/antonyaigc/status/2127139196637000136) |
 | 41 | [Shinobi vs Giant Samurai](prompts/sucker-punch-shinobi/README.md) | 29s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#sucker-punch-shinobi) | [X post](https://x.com/neuralshockwave/status/2127076672780562718) |
+| 60 | [Time Keeper TOKI](prompts/time-keeper-toki/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#time-keeper-toki) | [X post](https://x.com/ai_lifehack55/status/2131595448129642691) |
 
 ## Cinema & Drama
 
@@ -54,6 +55,11 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 55 | [Dining-Table Dance](prompts/dining-table-dance/README.md) | 25s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#dining-table-dance) | [X post](https://x.com/msjiaozhu/status/2130242307811361211) |
 | 56 | [Rooftop Selfie Duel](prompts/rooftop-selfie-duel/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#rooftop-selfie-duel) | [X post](https://x.com/ai_lifehack55/status/2130959051001577537) |
 | 58 | [Kabukicho Night Group Walk](prompts/kabukicho-group-walk/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#kabukicho-group-walk) | [X post](https://x.com/K01357405/status/2130980875643064585) |
+| 59 | [Santa Maria Princess](prompts/santa-maria-princess/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#santa-maria-princess) | [X post](https://x.com/ESTEBUENOSTUDIO/status/2131323244288344553) |
+| 61 | [Doorway Shoulder Dance](prompts/doorway-shoulder-dance/README.md) | 12s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#doorway-shoulder-dance) | [X post](https://x.com/msjiaozhu/status/2131602083036221675) |
+| 63 | [Christmas Gifts We Deserved](prompts/christmas-gifts-we-deserved/README.md) | 27s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#christmas-gifts-we-deserved) | [X post](https://x.com/LHaviuk/status/2131938715937448042) |
+| 64 | [School Memories](prompts/school-memories/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#school-memories) | [X post](https://x.com/abs_crea8or/status/2132037819334021474) |
+| 65 | [Grocery Store Robbery Romance](prompts/grocery-robbery-romance/README.md) | 28s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#grocery-robbery-romance) | [X post](https://x.com/Rosey_watson/status/2132113303103066577) |
 
 ## Fantasy & Sci-Fi
 
@@ -73,6 +79,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 49 | [Megalodon Deep-Sea Pass](prompts/megalodon-deep-sea/README.md) | 10s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#megalodon-deep-sea) | [X post](https://x.com/JasonHeatony7/status/2129119293723779443) |
 | 50 | [The Girl Who Freed a Star](prompts/girl-who-freed-a-star/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#girl-who-freed-a-star) | [X post](https://x.com/art_muse/status/2129619205410767063) |
 | 57 | [Missed the Bus, Not the Class](prompts/missed-the-bus/README.md) | 20s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#missed-the-bus) | [X post](https://x.com/anditiarizki/status/2130973300994211891) |
+| 62 | [Mobile City Sprint](prompts/mobile-city-sprint/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#mobile-city-sprint) | [X post](https://x.com/AllaAisling/status/2131804273105424463) |
 
 ## Miniature & Creative
 

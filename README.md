@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **65 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 65 examples without leaving the gallery.
+A curated collection of **66 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 66 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -80,6 +80,7 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 50 | [The Girl Who Freed a Star](prompts/girl-who-freed-a-star/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#girl-who-freed-a-star) | [X post](https://x.com/art_muse/status/2129619205410767063) |
 | 57 | [Missed the Bus, Not the Class](prompts/missed-the-bus/README.md) | 20s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#missed-the-bus) | [X post](https://x.com/anditiarizki/status/2130973300994211891) |
 | 62 | [Mobile City Sprint](prompts/mobile-city-sprint/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#mobile-city-sprint) | [X post](https://x.com/AllaAisling/status/2131804273105424463) |
+| 66 | [The Orchestra of Extinct Creatures](prompts/orchestra-of-extinct-creatures/README.md) | 15s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#orchestra-of-extinct-creatures) | [X post](https://x.com/DeCat2025/status/2132322437618405427) |
 
 ## Miniature & Creative
 

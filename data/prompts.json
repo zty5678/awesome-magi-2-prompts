@@ -1057,5 +1057,21 @@
     "aspect_ratio": "16:9",
     "needs_references": false,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#grocery-robbery-romance"
+  },
+  {
+    "id": "orchestra-of-extinct-creatures",
+    "title": "The Orchestra of Extinct Creatures",
+    "category": "Fantasy & Sci-Fi",
+    "prompt_file": "prompts/orchestra-of-extinct-creatures/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/orchestra-of-extinct-creatures.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/orchestra-of-extinct-creatures.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/DeCat2025/status/2132322437618405427",
+    "original_prompt_post_url": "https://x.com/DeCat2025/status/2132322437618405427",
+    "author": "DeCat2025",
+    "duration_seconds": 15.1,
+    "aspect_ratio": "16:9",
+    "needs_references": false,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#orchestra-of-extinct-creatures"
   }
 ]

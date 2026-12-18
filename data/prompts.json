@@ -431,7 +431,7 @@
     "original_video_post_url": "https://x.com/su_nagomi/status/2126812365740277794",
     "original_prompt_post_url": "https://x.com/su_nagomi/status/2126812370760851657",
     "author": "su_nagomi",
-    "duration_seconds": 15.0,
+    "duration_seconds": 15,
     "aspect_ratio": "16:9",
     "needs_references": false,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#zero-percent-turbo-start"
@@ -467,7 +467,7 @@
     "original_video_post_url": "https://x.com/shikoba_86/status/2126727124916584781",
     "original_prompt_post_url": "https://x.com/shikoba_86/status/2126727124916584781",
     "author": "shikoba_86",
-    "duration_seconds": 15.0,
+    "duration_seconds": 15,
     "aspect_ratio": "16:9",
     "needs_references": false,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#desert-pickup-commercial"
@@ -679,7 +679,7 @@
     "original_video_post_url": "https://x.com/johnAGI168/status/2126534486795960588",
     "original_prompt_post_url": "https://x.com/johnAGI168/status/2126534597664031126",
     "author": "johnAGI168",
-    "duration_seconds": 18.0,
+    "duration_seconds": 18,
     "aspect_ratio": "9:16",
     "needs_references": true,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#ootd-fashion-vlog"
@@ -797,7 +797,7 @@
     "original_video_post_url": "https://x.com/JasonHeatony7/status/2129119293723779443",
     "original_prompt_post_url": "https://x.com/JasonHeatony7/status/2129119293723779443",
     "author": "JasonHeatony7",
-    "duration_seconds": 10.0,
+    "duration_seconds": 10,
     "aspect_ratio": "16:9",
     "needs_references": false,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#megalodon-deep-sea"
@@ -1073,5 +1073,39 @@
     "aspect_ratio": "16:9",
     "needs_references": false,
     "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#orchestra-of-extinct-creatures"
+  },
+  {
+    "index": 67,
+    "id": "time-to-fight-ink-god",
+    "title": "Time to Fight: Nobody's Getting Out of Here",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/time-to-fight-ink-god/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/time-to-fight-ink-god.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/time-to-fight-ink-god.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/iamzvai/status/2133744059114045727",
+    "original_prompt_post_url": "https://x.com/iamzvai/status/2133744059114045727",
+    "author": "iamzvai",
+    "duration_seconds": 16.2,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#time-to-fight-ink-god"
+  },
+  {
+    "index": 68,
+    "id": "molten-saw-chakrams",
+    "title": "Molten Saw-Chakrams vs. Abyssal Spiral Spear",
+    "category": "Action & Chase",
+    "prompt_file": "prompts/molten-saw-chakrams/prompt.txt",
+    "video_url": "https://magivideo.me/collected-media/videos/molten-saw-chakrams.mp4",
+    "poster_url": "https://magivideo.me/collected-media/posters/molten-saw-chakrams.jpg",
+    "reference_image_urls": [],
+    "original_video_post_url": "https://x.com/iamzvai/status/2133766714542145720",
+    "original_prompt_post_url": "https://x.com/iamzvai/status/2133766714542145720",
+    "author": "iamzvai",
+    "duration_seconds": 22.9,
+    "aspect_ratio": "16:9",
+    "needs_references": true,
+    "gallery_url": "https://zty5678.github.io/awesome-magi-2-prompts/#molten-saw-chakrams"
   }
 ]

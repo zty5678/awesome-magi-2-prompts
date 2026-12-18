@@ -1,6 +1,6 @@
 # Awesome MAGI-2 Prompts
 
-A curated collection of **66 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 66 examples without leaving the gallery.
+A curated collection of **68 real MAGI-2 video prompts**, each paired with an example video, original post, and any published reference images. Browse the prompts below or [open the GitHub Pages video gallery](https://zty5678.github.io/awesome-magi-2-prompts/) to play all 68 examples without leaving the gallery.
 
 The prompt text is reproduced verbatim from the original posts. Some examples depend on reference images; check each entry before reusing it. Videos and posters are served by MagiVideo and are not committed to Git. The GitHub Pages gallery plays them in place.
 
@@ -28,6 +28,8 @@ For apps or scripts, [data/prompts.json](data/prompts.json) lists every prompt f
 | 37 | [Robot Boxing](prompts/robot-boxing/README.md) | 18s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#robot-boxing) | [X post](https://x.com/antonyaigc/status/2127139196637000136) |
 | 41 | [Shinobi vs Giant Samurai](prompts/sucker-punch-shinobi/README.md) | 29s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#sucker-punch-shinobi) | [X post](https://x.com/neuralshockwave/status/2127076672780562718) |
 | 60 | [Time Keeper TOKI](prompts/time-keeper-toki/README.md) | 30s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#time-keeper-toki) | [X post](https://x.com/ai_lifehack55/status/2131595448129642691) |
+| 67 | [Time to Fight: Nobody's Getting Out of Here](prompts/time-to-fight-ink-god/README.md) | 16s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#time-to-fight-ink-god) | [X post](https://x.com/iamzvai/status/2133744059114045727) |
+| 68 | [Molten Saw-Chakrams vs. Abyssal Spiral Spear](prompts/molten-saw-chakrams/README.md) | 23s | [Watch](https://zty5678.github.io/awesome-magi-2-prompts/#molten-saw-chakrams) | [X post](https://x.com/iamzvai/status/2133766714542145720) |
 
 ## Cinema & Drama
 
